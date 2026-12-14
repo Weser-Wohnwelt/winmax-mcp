@@ -1,0 +1,25 @@
+{
+  "name": "winmax-mcp",
+  "version": "1.0.0",
+  "description": "MCP-Server für die Warenwirtschaft WinMAX (Clasen): Artikelstammdaten, Bilder, Auftragsstatus und Bestand über die offizielle WinMAX-API und die XcalibuR-Schnittstelle – für Claude und andere KI-Assistenten.",
+  "license": "AGPL-3.0-only",
+  "private": false,
+  "repository": { "type": "git", "url": "https://github.com/Weser-Wohnwelt/winmax-mcp.git" },
+  "type": "commonjs",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node skripte/tests.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "winmax", "clasen", "moebelhandel", "warenwirtschaft", "claude"],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "cookie-session": "^2.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "fast-xml-parser": "^4.4.1",
+    "sharp": "^0.34.0",
+    "zod": "^4.4.3"
+  }
+}
